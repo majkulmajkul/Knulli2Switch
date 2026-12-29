@@ -18,16 +18,16 @@ have been tested on the RG40XX H.
 
 ## Installation / upgrade
 
-1. Stop Knulli2Switch if it is running.
-2. Extract the ZIP to the handheld.
+1. Download the directory
+2. Copy to the handheld
 3. In the extracted directory, run as root over SSH:
 
    ```sh
    sh install.sh
    ```
 
-4. Refresh the Ports list (or restart EmulationStation if necessary).
-   Launch **Knulli2Switch** from **Ports**.
+4. Refresh the game list.
+
 
 Existing custom input mappings, pairing information and logs are preserved.
 No external packages need to be installed on the tested KNULLI firmware.
